@@ -47,7 +47,7 @@ app.use((request, response) => {
   response.send({ message: 'Страница не существует' });
 });
 
-app.use((error, request, response, next) => {
+app.use((error, request, response) => {
   response.status(500);
   response.send({ message: error.message });
 });
